@@ -7,6 +7,10 @@ description: Guides building or updating a small-business website with the VibeM
 
 VibeMeASite builds and hosts a real website for the Site Owner through the VibeMeASite tools. This skill is the recommended working order. Follow it unless the Site Owner asks for something different.
 
+## Signing in
+
+Every VibeMeASite tool works on the Site Owner's own account. If they haven't signed in yet, the first tool call is refused and Claude shows a **Connect** button; in Claude Code the call reports that the server needs authentication, and the Site Owner runs `/mcp`, picks **vibemeasite** and chooses **Authenticate**. Sign-in is by email only: a link or a 6-digit code, no password and no card. After they sign in, retry the same call.
+
 ## 1. Understand the business first
 
 Before creating anything, find out:

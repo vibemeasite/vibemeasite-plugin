@@ -10,8 +10,8 @@ This plugin bundles two things:
 ## Getting started
 
 1. Install the plugin.
-2. The first time Claude uses VibeMeASite, a sign-in page opens. Enter your email address; there is no password — click the link we email you, or type the 6-digit code from the email.
-3. Ask Claude something like: *"Set up a website for my plumbing business, Rivera Plumbing, with Home, Services and Contact pages."*
+2. Ask Claude something like: *"Build a website for my plumbing business, Rivera Plumbing, with Home, Services and Contact pages."*
+3. When Claude first reaches for VibeMeASite, click **Connect** (in Claude Code, run `/mcp`, pick **vibemeasite** and choose **Authenticate**). Enter your email address; there is no password and no credit card — click the link we email you, or type the 6-digit code from the email. Claude then carries on with your request.
 
 More examples and details: [vibemeasite.com/connector](https://vibemeasite.com/connector).
 
